@@ -1,0 +1,46 @@
+{
+  "name": "ALL DESIGN PUB",
+  "slug": "all-design-pub",
+  "activity": "Marouen Fathalli",
+  "slogan": "Donnez vie à vos idées, faites briller votre image !",
+  "description": "ALL Design Pub est une entreprise spécialisée dans la conception, la fabrication et la réalisation de solutions publicitaires et d'aménagement visuel.\nNous mettons notre savoir-faire et notre créativité à votre service à travers une large gamme de prestations : enseignes lumineuses, façades Alucobond, structures métalliques, impression numérique, signalétique, lettres boîtiers 3D, afficheurs LED, stores bras invisibles, abris de voiture et supports de communication personnalisés.",
+  "services": [
+    "Enseignes Lumineuse",
+    "Facade Alucobond",
+    "Structure métalique",
+    "Impression Numérique",
+    "Store bras invisible",
+    "Abris de voiture",
+    "Affichage & Signalétique",
+    "Afficheur LED",
+    "Lettres Boitier 3D",
+    "Carte visite & Flayer",
+    "Rollup & X banner"
+  ],
+  "phone": "20603205",
+  "whatsapp": "50 0230 53",
+  "email": "alldesignadaa@gmail.com",
+  "website": "",
+  "address": "26 Av Khalil Gebran Khalil borj louzir vers cité mansora",
+  "map": "36.8750051225707, 10.200841495892593",
+  "hours": "du Lundi au Samedi de 8H00 à 18H00",
+  "facebook": "https://www.facebook.com/Pub.no.stop/?locale=fr_FR",
+  "instagram": "https://www.instagram.com/all_design_ad/",
+  "linkedin": "",
+  "tiktok": "https://www.tiktok.com/@all.design90",
+  "color": "#325386",
+  "template": "modern",
+  "lang": "fr",
+  "images": {
+    "logo": "logo.webp",
+    "photos": [
+      "photo1.webp",
+      "photo2.webp",
+      "photo3.webp",
+      "photo4.webp",
+      "photo5.webp",
+      "photo6.webp"
+    ]
+  },
+  "updatedAt": "2026-11-26T15:59:26.942Z"
+}
